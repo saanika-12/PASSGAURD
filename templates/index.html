@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PASSGUARD | Your First Line of Digital Defense</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="scene" aria-hidden="true">
+  <div class="layer sky"></div>
+  <div class="layer rays"></div>
+  <div class="layer streams"></div>
+  <div class="layer motes" id="motes"></div>
+  <svg class="layer land" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice">
+    <defs>
+      <linearGradient id="gL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B6A9ED"/><stop offset=".5" stop-color="#F0BCA7"/><stop offset="1" stop-color="#292052"/></linearGradient>
+      <linearGradient id="gV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7779C9"/><stop offset="1" stop-color="#11102D"/></linearGradient>
+      <linearGradient id="gO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#79C8F2"/><stop offset="1" stop-color="#79C8F2" stop-opacity="0"/></linearGradient>
+    </defs>
+    <path d="M0 460V300L140 250 300 310 440 230 610 320 760 260 940 330 1140 240 1440 320V460Z" fill="#11102D"/>
+    <path d="M120 460L180 330 260 300 330 380 360 460Z" fill="url(#gV)"/>
+    <path d="M240 460L330 350 430 330 500 400 520 460Z" fill="url(#gL)" opacity=".9"/>
+    <path d="M900 460L960 340 1060 310 1130 390 1160 460Z" fill="url(#gV)"/>
+    <path d="M1040 460L1130 320 1240 300 1330 380 1380 460Z" fill="url(#gL)" opacity=".85"/>
+    <path d="M590 460V250l14-24 14 24v210zM700 460V300l10-18 10 18v160zM800 460V270l12-22 12 22v190z" fill="url(#gO)" opacity=".7"/>
+    <path d="M0 460V415c240-24 480-6 720 4s520-26 720 8v33Z" fill="#09091F"/>
+  </svg>
+</div>
+
+<header class="top">
+  <a class="brand" href="#overview" data-go="0" aria-label="PASSGUARD home">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2l8 3v7c0 5-3.5 8.5-8 10-4.5-1.500-8-5-8-10V5z"/><path d="M12 9v6"/></svg>PASSGUARD
+  </a>
+  <nav class="links" aria-label="Sections">
+    <a href="#overview" data-go="0">Overview</a><a href="#analyze" data-go="1">Analyze</a><a href="#generate" data-go="2">Generate</a><a href="#method" data-go="3">Method</a>
+    <span class="ind"></span>
+  </nav>
+  <button class="ghost sm" data-go="3">Explore Security</button>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main id="slides">
+
+<!-- 1 OVERVIEW -->
+<section class="slide" aria-label="Overview">
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 500 520">
+      <defs>
+        <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#79C8F2" stop-opacity=".45"/><stop offset=".55" stop-color="#7779C9" stop-opacity=".18"/><stop offset="1" stop-color="#7779C9" stop-opacity="0"/></radialGradient>
+        <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B6A9ED"/><stop offset=".5" stop-color="#7779C9"/><stop offset="1" stop-color="#292052"/></linearGradient>
+        <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+      </defs>
+      <circle cx="250" cy="260" r="245" fill="url(#halo)"/>
+      <g transform="rotate(-18 250 260)"><ellipse cx="250" cy="260" rx="225" ry="66" fill="none" stroke="#B6A9ED" stroke-opacity=".5" stroke-dasharray="2 9"/>
+        <circle r="5" fill="#79C8F2"><animateMotion dur="16s" repeatCount="indefinite" path="M25 260A225 66 0 1 1 475 260A225 66 0 1 1 25 260"/></circle></g>
+      <g transform="rotate(24 250 260)"><ellipse cx="250" cy="260" rx="200" ry="52" fill="none" stroke="#79C8F2" stroke-opacity=".35" stroke-dasharray="1 7"/>
+        <circle r="4" fill="#F0BCA7"><animateMotion dur="22s" repeatCount="indefinite" path="M450 260A200 52 0 1 0 50 260A200 52 0 1 0 450 260"/></circle></g>
+      <g class="shield">
+        <path d="M250 60L390 112V250C390 350 330 420 250 462C170 420 110 350 110 250V112Z" fill="#79C8F2" opacity=".35" filter="url(#gl)"/>
+        <path d="M250 60L390 112V250C390 350 330 420 250 462C170 420 110 350 110 250V112Z" fill="url(#sh)" fill-opacity=".3" stroke="#B6A9ED" stroke-width="1.6"/>
+        <path d="M250 60L110 112V250C110 350 170 420 250 462Z" fill="#F6F3FF" opacity=".06"/>
+        <path d="M250 60V462M110 180L250 230 390 180M150 330L250 230 350 330" fill="none" stroke="#B6A9ED" stroke-opacity=".28"/>
+        <path d="M250 60L390 112V250C390 350 330 420 250 462C170 420 110 350 110 250V112Z" fill="none" stroke="#7779C9" stroke-opacity=".5" transform="translate(250 261) scale(.82) translate(-250 -261)"/>
+        <circle class="pulse" cx="250" cy="226" r="34" fill="#E9B76D" filter="url(#gl)"/>
+        <circle cx="250" cy="226" r="23" fill="#F0BCA7"/><path d="M238 240h24l8 62h-40z" fill="#F0BCA7"/>
+        <circle cx="250" cy="224" r="9" fill="#11102D"/><path d="M246 228h8l3 34h-14z" fill="#11102D"/>
+      </g>
+      <g fill="none" stroke="#79C8F2" stroke-opacity=".6" class="float">
+        <polygon points="62,120 76,112 90,120 90,136 76,144 62,136"/><polygon points="420,380 430,374 440,380 440,392 430,398 420,392" stroke="#F0BCA7"/><polygon points="400,96 410,90 420,96 420,108 410,114 400,108" stroke="#B6A9ED"/>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap hero"><div class="intro">
+    <p class="eyebrow">DIGITAL SECURITY / 001</p>
+    <h1>Protect What Matters.</h1><hr>
+    <p class="tag">Your First Line of Digital Defense.</p>
+    <p>PASSGUARD tests a password against clear, published security rules, shows exactly where it is weak, and builds a random replacement. Everything runs on your own machine and nothing is saved.</p>
+    <div class="actions"><button class="btn" data-go="1">Explore Analyzer</button><button class="ghost" data-go="2">Generate Password</button></div>
+  </div></div>
+</section>
+
+<!-- 2 ANALYZE -->
+<section class="slide" aria-label="Analyze"><div class="wrap">
+  <div class="intro"><p class="eyebrow">DIGITAL SECURITY / 002</p><h2>Analyze</h2><hr>
+    <p>Paste a password to see its strength, estimated guessing time and what to fix. Try the examples to watch each rule react.</p>
+    <p class="eyebrow ex">Examples</p><div class="chips" id="samples"></div></div>
+  <div class="panel" id="ana">
+    <label for="pw" class="lbl">Password to test</label>
+    <div class="field"><input id="pw" type="password" autocomplete="off" spellcheck="false" maxlength="256" placeholder="Enter a password">
+      <button class="icon eye" data-eye="pw" aria-label="Show password" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="c" d="M3 3l18 18"/></svg></button></div>
+    <div class="meter" id="m1"><div class="bar"><i></i></div><div class="read"><b class="lab">-</b><span><span class="num">0</span>/100</span></div></div>
+    <dl class="stats"><div><dt>Entropy</dt><dd id="ent">-</dd></div><div><dt>Time to crack (estimate)</dt><dd id="crk">-</dd></div></dl>
+    <ul class="checks" id="checks"></ul>
+    <h3>Recommendations</h3><ul class="recs" id="recs"><li>Type or paste a password to analyze it.</li></ul>
+    <div class="row2"><button class="btn" id="go-an">Analyze</button><button class="ghost" id="clr">Clear</button></div>
+    <div class="settings"><div class="row"><span>Analyze as I type</span><button class="sw" role="switch" aria-checked="true" data-k="live" aria-label="Analyze as I type"><span></span></button></div>
+    <div class="row"><span>Hide password by default</span><button class="sw" role="switch" aria-checked="true" data-k="mask" aria-label="Hide password by default"><span></span></button></div></div>
+  </div>
+</div></section>
+
+<!-- 3 GENERATE -->
+<section class="slide" aria-label="Generate"><div class="wrap">
+  <div class="intro"><p class="eyebrow">DIGITAL SECURITY / 003</p><h2>Generate</h2><hr>
+    <p>Passwords come from your operating system's cryptographic random source. Pick a length and the character sets you need, and PASSGUARD rates the result instantly.</p></div>
+  <div class="panel">
+    <label for="out" class="lbl">Generated password</label>
+    <div class="field"><input id="out" type="text" readonly spellcheck="false" value="">
+      <button class="icon eye" data-eye="out" aria-label="Hide password" aria-pressed="true" type="button"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="c" d="M3 3l18 18"/></svg></button>
+      <button class="icon" id="copy" aria-label="Copy password" type="button"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5h10"/></svg></button></div>
+    <div class="meter" id="m2"><div class="bar"><i></i></div><div class="read"><b class="lab">-</b><span><span class="num">0</span>/100</span></div></div>
+    <div class="range"><label for="len">Length</label><output id="lenv">16</output><input id="len" type="range" min="8" max="64" value="16"></div>
+    <div class="settings g">
+      <div class="row"><span>Uppercase (A-Z)</span><button class="sw" role="switch" aria-checked="true" data-k="upper" aria-label="Uppercase"><span></span></button></div>
+      <div class="row"><span>Lowercase (a-z)</span><button class="sw" role="switch" aria-checked="true" data-k="lower" aria-label="Lowercase"><span></span></button></div>
+      <div class="row"><span>Numbers (0-9)</span><button class="sw" role="switch" aria-checked="true" data-k="digits" aria-label="Numbers"><span></span></button></div>
+      <div class="row"><span>Special characters (!@#$)</span><button class="sw" role="switch" aria-checked="true" data-k="symbols" aria-label="Special characters"><span></span></button></div>
+      <div class="row"><span>Skip look-alikes (I l 1 O 0)</span><button class="sw" role="switch" aria-checked="false" data-k="avoid_ambiguous" aria-label="Skip look-alike characters"><span></span></button></div></div>
+    <div class="row2"><button class="btn" id="gen"><span class="spin"></span>Generate new</button><button class="ghost" id="toan">Analyze this</button></div>
+  </div>
+</div></section>
+
+<!-- 4 METHOD -->
+<section class="slide" aria-label="Method"><div class="wrap">
+  <div class="intro"><p class="eyebrow">DIGITAL SECURITY / 004</p><h2>Method</h2><hr>
+    <p>Every result can be explained. The score is a plain 0 to 100 sum: under 40 is Weak, 40 to 69 is Medium, 70 and above is Strong.</p>
+    <p>Passwords reach only the local Python server for scoring. They are never written to disk, logged or sent anywhere else.</p>
+    <div class="actions"><button class="btn" data-go="1">Test an example</button></div></div>
+  <ol class="rules">
+    <li><b>How analysis works</b>The password goes to your local Flask server, the rules run, and the result comes back. Nothing is stored.</li>
+    <li><b>How weak patterns are found</b>Passwords under 8 characters, repeated characters (aaa) and chunks (abab), sequences (abc, 123, qwerty), and common passwords or words, including swaps like P@ssw0rd.</li>
+    <li><b>How scoring works</b>Length gives 2.5 points per character up to 16 (max 40), with bonuses at 16 and 20 characters. Each character type adds 10. Common words (-25), repeats (-15 or -10), sequences (-15) and single-type passwords (-15) subtract. Under 8 characters caps at 30, and a common password caps at 10.</li>
+    <li><b>How generation works</b>Python's secrets module picks every character, guarantees one from each selected set, shuffles, and re-rolls any result containing a repeat or sequence.</li>
+    <li><b>Good practice</b>Use a different password for every account, 16 or more characters, keep them in a password manager, and turn on two-factor authentication.</li>
+  </ol>
+</div></section>
+
+</main>
+
+<footer class="pager"><span class="count"><b id="cur">01</b> / 04</span>
+  <div class="dots" role="tablist" aria-label="Sections"></div>
+  <div class="arrows"><button class="icon" id="prev" aria-label="Previous section"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="icon" id="next" aria-label="Next section"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
